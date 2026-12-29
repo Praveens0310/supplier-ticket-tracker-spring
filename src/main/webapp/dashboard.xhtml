@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html">
+<h:head><title>Supplier Tickets Dashboard (JSF)</title></h:head>
+<h:body>
+  <h1>Supplier Tickets Dashboard</h1>
+  <p>Rendered by Jakarta Faces (JSF) with a CDI backing bean.</p>
+  <ul>
+    <li>Total tickets: <h:outputText value="#{dashboardBean.totalCount}"/></li>
+    <li>Open: <h:outputText value="#{dashboardBean.openCount}"/></li>
+    <li>In progress: <h:outputText value="#{dashboardBean.inProgressCount}"/></li>
+    <li>Resolved: <h:outputText value="#{dashboardBean.resolvedCount}"/></li>
+  </ul>
+  <p><a href="tickets">Back to JSP ticket list</a></p>
+</h:body>
+</html>

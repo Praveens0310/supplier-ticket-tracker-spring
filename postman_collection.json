@@ -1,0 +1,15 @@
+{
+  "info": {"name": "Supplier Ticket Tracker (local lab)", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "item": [
+    {"name": "List tickets", "request": {"method": "GET", "url": "http://localhost:8080/api/tickets",
+      "auth": {"type": "basic", "basic": [{"key": "username", "value": "praveen"}, {"key": "password", "value": "user123"}]}}},
+    {"name": "Create ticket", "request": {"method": "POST", "url": "http://localhost:8080/api/tickets",
+      "auth": {"type": "basic", "basic": [{"key": "username", "value": "admin"}, {"key": "password", "value": "admin123"}]},
+      "header": [{"key": "Content-Type", "value": "application/json"}],
+      "body": {"mode": "raw", "raw": "{\"title\":\"ASN rejected\",\"supplierName\":\"Acme Components\",\"priority\":\"HIGH\",\"assignee\":\"praveen\"}"}}},
+    {"name": "Update status", "request": {"method": "PATCH", "url": "http://localhost:8080/api/tickets/1/status",
+      "auth": {"type": "basic", "basic": [{"key": "username", "value": "admin"}, {"key": "password", "value": "admin123"}]},
+      "header": [{"key": "Content-Type", "value": "application/json"}],
+      "body": {"mode": "raw", "raw": "{\"status\":\"IN_PROGRESS\"}"}}}
+  ]
+}
